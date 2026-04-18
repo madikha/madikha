@@ -1,33 +1,27 @@
-# Hi there, I'm Madikha Hameed! 👋
+# Madikha Hameed
 
-### 🚀 Software Engineer | Robotic Process Automation (RPA) Expert | AI Agent Architect
+## Software Engineer | Robotic Process Automation (RPA) Expert | AI Agent Architect
 
-I am a passionate **Software Engineer** dedicated to bridging the gap between traditional automation and the future of **Agentic AI**. With a solid foundation in software engineering and professional expertise in **Robotic Process Automation (RPA)**, I specialize in building workflows that are not just automated, but intelligent.
-
----
-
-### 🛠️ Professional Expertise
-- **Automation:** RPA Engineering & Technical Deployments.
-- **AI & Agents:** Building autonomous AI Agents & Agentic Workflows.
-- **Software Engineering:** Full-lifecycle development and system architecture.
-- **Tools & Tech:** Python, Git, Contact Flows, and Intelligent Process Automation.
+I am a Software Engineer bridging the gap between traditional enterprise automation and autonomous intelligent systems. My expertise lies in designing robust software architectures and deploying complex Robotic Process Automation (RPA) workflows, now evolving towards Agentic AI.
 
 ---
 
-### 🔭 Current Mission
-- **Transforming RPA to IPA:** Integrating LLMs with RPA bots to handle complex, unstructured tasks.
-- **Agentic Frameworks:** Mastering autonomous agents to solve real-world business challenges.
-- **Innovation:** Exploring the frontier of AI-driven technical deployments.
+### Professional Core Competencies
+- **Software Engineering:** System Design, Application Development, SDLC.
+- **Automation & RPA:** Process Discovery, Technical Deployment, Workflow Optimization.
+- **AI & Intelligent Systems:** AI Agent Design, Agentic Frameworks (e.g., LangChain/CrewAI), LLM Integration.
 
 ---
 
-### ⚡ Fun Fact
-I don't just write code; I design digital workforces that think, adapt, and execute.
+### Current Focus
+I am dedicated to transforming traditional robotic process automation into **Intelligent Process Automation (IPA)** by incorporating autonomous AI agents that can adapt, think, and handle complex business logic.
 
 ---
 
-### 📫 Let's Collaborate
-- **GitHub:** [madikha](https://github.com/madikha)
-- **Status:** Open to discussions on AI Agents, Automation Strategy, and Engineering Excellence.
+### Tech Stack
+Python | RPA Tools | Git | Contact Flows | Intelligent Automation
 
 ---
+
+### Collaboration
+I am open to discussions on AI Strategy, Automation Architecture, and Software Excellence. You can reach out to me via my GitHub profile for professional inquiries or collaborative projects.
